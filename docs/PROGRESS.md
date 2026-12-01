@@ -10,6 +10,8 @@
 ## Plans Index (active/recent — see `SESSION-LOG-ARCHIVE.md` for earlier plans)
 | Date | Plan | Epic | Status | Notes |
 |------|------|------|--------|-------|
+| 2026-12-01 | [anthropic-claude-team-research-support](plans/2026-12-01-02-anthropic-claude-team-research-support.md) | E0 | done | Listed 20 seats under Anthropic’s Claude Team plan for scientists. |
+| 2026-12-01 | [openai-academic-researchers-grant](plans/2026-12-01-01-openai-academic-researchers-grant.md) | E0 | done | Added the October-approved pilot grant to News and Grants & Awards and archived the original approval email privately in Drive. |
 | 2026-10-28 | [selected-publications](plans/2026-10-28-01-selected-publications.md) | E0 | done | Added DeepWukong `[J1]`, TDSC `[J2]`, and RamFuzz `[C18]` to Selected Publications; verified against Full List; commit/push authorized. |
 | 2026-10-22 | [remove-direct-accept-badges](plans/2026-10-22-01-remove-direct-accept-badges.md) | E0 | done | Removed all three Direct Accept badges; retained 119/2375=5.01% in the venue lines. |
 | 2026-10-21 | [icse-2027-direct-acceptance](plans/2026-10-21-04-icse-2027-direct-acceptance.md) | E0 | done | Added Direct Accept badges and 119/2375=5.01% direct acceptance rates to all three entries; updated both News items. |
@@ -48,6 +50,13 @@
 | LDD | Keep durable project state in `docs/PROGRESS.md`; create a dated plan before future implementation or content edits. |
 
 ## Session Log
+
+### 2026-12-01
+- **Completed:** Added the OpenAI ChatGPT for Academic Researchers pilot grant to `10/2026` News and Grants & Awards using the October 18 approval date. Listed the published pilot benefit and archived the original EML in the private Drive folder `Academic / Research / Grants & Awards`.
+- **Completed:** Added the Claude Team plan for scientists to October News and Grants & Awards. Anthropic's email confirms the program, and the user supplied the count of 20 seats.
+- **Verification:** Checked the four HTML entries, News order, GIF, and official URLs (HTTP 200). Confirmed Drive file format, size, parent, and owner-only access. `git diff --check` passed. Browser inspection was unavailable.
+- **Files:** `index.html`, the two 2026-12-01 plans, and `docs/PROGRESS.md`.
+- **Deployment:** User requested committing both updates and pushing to `main`, the GitHub Pages source branch.
 
 ### 2026-10-28
 - **Focus:** Add three existing papers to Selected Publications.
