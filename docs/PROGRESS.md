@@ -10,6 +10,7 @@
 ## Plans Index (active/recent — see `SESSION-LOG-ARCHIVE.md` for earlier plans)
 | Date | Plan | Epic | Status | Notes |
 |------|------|------|--------|-------|
+| 2026-12-13 | [publication-pdfs](plans/2026-12-13-01-publication-pdfs.md) | E0 | done | 26 local PDFs and one Springer download link for C4. |
 | 2026-12-01 | [anthropic-claude-team-research-support](plans/2026-12-01-02-anthropic-claude-team-research-support.md) | E0 | done | Listed 20 seats under Anthropic’s Claude Team plan for scientists. |
 | 2026-12-01 | [openai-academic-researchers-grant](plans/2026-12-01-01-openai-academic-researchers-grant.md) | E0 | done | Added the October-approved pilot grant to News and Grants & Awards and archived the original approval email privately in Drive. |
 | 2026-10-28 | [selected-publications](plans/2026-10-28-01-selected-publications.md) | E0 | done | Added DeepWukong `[J1]`, TDSC `[J2]`, and RamFuzz `[C18]` to Selected Publications; verified against Full List; commit/push authorized. |
@@ -29,7 +30,7 @@
 | 2026-10-07 | [neurosymland-publication](plans/2026-10-07-01-neurosymland-publication.md) | E0 | done | Added matching IROS 2026 `[C20]` entries to Selected and Full Publications with CORE-A and Best Paper Candidate badges. |
 
 ## Next Steps
-- **Publication follow-up:** ICSE 2027 `[C21]` and `[C22]` retain acceptance rates in the venue line without Direct Accept badges; `[C22]` is Full-List-only. Add PDF/DOI/BibTeX links when supplied.
+- **Publication follow-up:** Add a public author copy of C4 if available. C21 and C22 have PDFs. Add DOI/BibTeX links when supplied and keep C22 in the Full List only.
 - **Immediate:** MajorDomo Catalyst Grant year confirmed as 2026 and updated. Add its actual funding amount only when confirmed by the award notification.
 - **Pending links:** Add Weixian Qian and Tianyi Yang homepage URLs if supplied or reliably identified.
 - **Before any future code/content change:** Create a new dated plan under `docs/plans/` and add it to this index.
@@ -50,6 +51,12 @@
 | LDD | Keep durable project state in `docs/PROGRESS.md`; create a dated plan before future implementation or content edits. |
 
 ## Session Log
+
+### 2026-12-13
+- Added six missing PDF buttons, fixed C4's empty link and replaced four external PDF targets with local copies. Updated Research Directions and kept both publication lists in sync.
+- Verified all 26 local titles and Xiao Cheng's authorship, source equality and all pages of ten new PDFs, local HTTP links, BibTeX targets, 27 Full and 17 Selected entries, Chromium previews and `git diff --check`.
+- Files include `index.html`, `html/publications.html`, the ten files in `data/` listed in the [plan](plans/2026-12-13-01-publication-pdfs.md), that plan and this log.
+- C4 requires Springer access until a public copy is available. The user requested a commit and push to `main` for GitHub Pages.
 
 ### 2026-12-01
 - **Completed:** Added the OpenAI ChatGPT for Academic Researchers pilot grant to `10/2026` News and Grants & Awards using the October 18 approval date. Listed the published pilot benefit and archived the original EML in the private Drive folder `Academic / Research / Grants & Awards`.
