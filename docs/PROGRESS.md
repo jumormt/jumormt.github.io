@@ -10,6 +10,9 @@
 ## Plans Index (active/recent — see `SESSION-LOG-ARCHIVE.md` for earlier plans)
 | Date | Plan | Epic | Status | Notes |
 |------|------|------|--------|-------|
+| 2026-12-13 | [applied-ai-pilot-grant](plans/2026-12-13-04-applied-ai-pilot-grant.md) | E0 | done | Added the AUD $3,500 pilot grant and corrected Jumpstart to Sole CI. |
+| 2026-12-13 | [jumpstart-grant](plans/2026-12-13-03-jumpstart-grant.md) | E0 | done | Listed Xiao Cheng as sole CI with the project title, AUD $25,000 budget and August 2026–August 2027 period. |
+| 2026-12-13 | [catalyst-grant](plans/2026-12-13-02-catalyst-grant.md) | E0 | done | Listed Majordomo as one of two 2026 Catalyst Grants university-wide. |
 | 2026-12-13 | [publication-pdfs](plans/2026-12-13-01-publication-pdfs.md) | E0 | done | 26 local PDFs and one Springer download link for C4. |
 | 2026-12-01 | [anthropic-claude-team-research-support](plans/2026-12-01-02-anthropic-claude-team-research-support.md) | E0 | done | Listed 20 seats under Anthropic’s Claude Team plan for scientists. |
 | 2026-12-01 | [openai-academic-researchers-grant](plans/2026-12-01-01-openai-academic-researchers-grant.md) | E0 | done | Added the October-approved pilot grant to News and Grants & Awards and archived the original approval email privately in Drive. |
@@ -31,7 +34,7 @@
 
 ## Next Steps
 - **Publication follow-up:** Add a public author copy of C4 if available. C21 and C22 have PDFs. Add DOI/BibTeX links when supplied and keep C22 in the Full List only.
-- **Immediate:** MajorDomo Catalyst Grant year confirmed as 2026 and updated. Add its actual funding amount only when confirmed by the award notification.
+- **Catalyst Grant:** The December Majordomo title and team supersede the October details. Only add funding if confirmed.
 - **Pending links:** Add Weixian Qian and Tianyi Yang homepage URLs if supplied or reliably identified.
 - **Before any future code/content change:** Create a new dated plan under `docs/plans/` and add it to this index.
 - **Likely next useful plan:** Add a lightweight static-site verification workflow for HTML/link checks and manual browser smoke testing.
@@ -53,6 +56,12 @@
 ## Session Log
 
 ### 2026-12-13
+- Added the Applied AI Research Centre Pilot Grant in `index.html` with Xiao Cheng as Lead CI, AUD $3,500 awarded and the 31 December spending deadline. Corrected Jumpstart to Sole CI in the entry and its plan. Updated the [pilot grant plan](plans/2026-12-13-04-applied-ai-pilot-grant.md) and this log.
+- Verified title, amount and date against the offer, only one investigator named, no document links, unchanged surrounding content, Chromium at 390 and 1250 px and `git diff --check`. No blockers.
+- Added the Jumpstart Scheme to Grants & Awards in `index.html`. The [plan](plans/2026-12-13-03-jumpstart-grant.md) and this log track the change. Used the application total as the project budget. The application remains private.
+- Checked the title, dates and budget against the form, sole CI label and bold name, absence of a PDF or link, preserved Catalyst entry and unchanged surrounding HTML. Chromium at 390 and 1250 px and `git diff --check` passed. No blockers.
+- Added the 2026 Majordomo Catalyst Grant to Grants & Awards in `index.html` using the user-supplied title, four team members and university-wide count. See the [plan](plans/2026-12-13-02-catalyst-grant.md) and this log.
+- Verified a single new list item, author order, bold name and unchanged Spark, News and other HTML. Chromium checks at 390 and 1250 px and `git diff --check` passed. No blockers. The user requested a commit and push of all three grant entries to `main` for GitHub Pages.
 - Added six missing PDF buttons, fixed C4's empty link and replaced four external PDF targets with local copies. Updated Research Directions and kept both publication lists in sync.
 - Verified all 26 local titles and Xiao Cheng's authorship, source equality and all pages of ten new PDFs, local HTTP links, BibTeX targets, 27 Full and 17 Selected entries, Chromium previews and `git diff --check`.
 - Files include `index.html`, `html/publications.html`, the ten files in `data/` listed in the [plan](plans/2026-12-13-01-publication-pdfs.md), that plan and this log.
