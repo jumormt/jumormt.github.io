@@ -10,6 +10,8 @@
 ## Plans Index (active/recent — see `SESSION-LOG-ARCHIVE.md` for earlier plans)
 | Date | Plan | Epic | Status | Notes |
 |------|------|------|--------|-------|
+| 2026-12-13 | [supervision-groups](plans/2026-12-13-06-supervision-groups.md) | E0 | done | Added three honours students and grouped both lists by degree. |
+| 2026-12-13 | [supervision-update](plans/2026-12-13-05-supervision-update.md) | E0 | done | Added Rui Mu to Current and moved Mingxiu Wang to Alumni. |
 | 2026-12-13 | [applied-ai-pilot-grant](plans/2026-12-13-04-applied-ai-pilot-grant.md) | E0 | done | Added the AUD $3,500 pilot grant and corrected Jumpstart to Sole CI. |
 | 2026-12-13 | [jumpstart-grant](plans/2026-12-13-03-jumpstart-grant.md) | E0 | done | Listed Xiao Cheng as sole CI with the project title, AUD $25,000 budget and August 2026–August 2027 period. |
 | 2026-12-13 | [catalyst-grant](plans/2026-12-13-02-catalyst-grant.md) | E0 | done | Listed Majordomo as one of two 2026 Catalyst Grants university-wide. |
@@ -56,6 +58,9 @@
 ## Session Log
 
 ### 2026-12-13
+- The user requested a commit and push of both Supervision updates to `main` for GitHub Pages. Unrelated local changes stay outside the commit.
+- Updated `index.html`, the [supervision groups plan](plans/2026-12-13-06-supervision-groups.md) and this log. Current (16) counts combined MRes + PhD students under PhD and lists summer research separately. Alumni (7) uses the degree supervised. Verified 23 unique names, preserved links, mobile anchor placement and toggles in Chromium at 390 and 1250 px. Diff review and `git diff --check` passed. No remaining tasks or blockers.
+- Updated Supervision in `index.html`, the [plan](plans/2026-12-13-05-supervision-update.md) and this log. Chromium confirmed Rui Mu in Current (13), Mingxiu Wang in Alumni (7), 20 unique names and correct disclosure behavior. Reviewed the HTML diff and passed `git diff --check`. No remaining tasks or blockers.
 - Added the Applied AI Research Centre Pilot Grant in `index.html` with Xiao Cheng as Lead CI, AUD $3,500 awarded and the 31 December spending deadline. Corrected Jumpstart to Sole CI in the entry and its plan. Updated the [pilot grant plan](plans/2026-12-13-04-applied-ai-pilot-grant.md) and this log.
 - Verified title, amount and date against the offer, only one investigator named, no document links, unchanged surrounding content, Chromium at 390 and 1250 px and `git diff --check`. No blockers.
 - Added the Jumpstart Scheme to Grants & Awards in `index.html`. The [plan](plans/2026-12-13-03-jumpstart-grant.md) and this log track the change. Used the application total as the project budget. The application remains private.
