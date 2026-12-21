@@ -10,7 +10,7 @@
 ## Plans Index (active/recent — see `SESSION-LOG-ARCHIVE.md` for earlier plans)
 | Date | Plan | Epic | Status | Notes |
 |------|------|------|--------|-------|
-| 2026-12-21 | [ARC DECRA](plans/2026-12-21-01-arc-decra.md) | E0 | done | Updated biography, page description and News. |
+| 2026-12-21 | [ARC DECRA](plans/2026-12-21-01-arc-decra.md) | E0 | done | Added only the DECRA sentence and News item. |
 | 2026-12-13 | [supervision-groups](plans/2026-12-13-06-supervision-groups.md) | E0 | done | Added three honours students and grouped both lists by degree. |
 | 2026-12-13 | [supervision-update](plans/2026-12-13-05-supervision-update.md) | E0 | done | Added Rui Mu to Current and moved Mingxiu Wang to Alumni. |
 | 2026-12-13 | [applied-ai-pilot-grant](plans/2026-12-13-04-applied-ai-pilot-grant.md) | E0 | done | Added the AUD $3,500 pilot grant and corrected Jumpstart to Sole CI. |
@@ -59,6 +59,7 @@
 ## Session Log
 
 ### 2026-12-21
+- Restored the original opening line and metadata in `index.html` per user feedback. Updated the DECRA plan and this log. Byte comparison with `74b6169` and the cumulative diff check confirmed exactly two additions and no changes to existing homepage text or formatting. No remaining edits or blockers.
 - Added DECRA to the biography and metadata in `index.html` and pinned a December thank-you to the ARC. Updated the [plan](plans/2026-12-21-01-arc-decra.md) and this log. Verified ARC link (HTTP 200), GIF, news order, Chromium at 360, 390 and 1250 px, preservation of local edits and `git diff --check`. No remaining edits or blockers. User requested a commit and push to `main` for GitHub Pages.
 
 ### 2026-12-13
