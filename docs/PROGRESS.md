@@ -10,6 +10,9 @@
 ## Plans Index (active/recent — see `SESSION-LOG-ARCHIVE.md` for earlier plans)
 | Date | Plan | Epic | Status | Notes |
 |------|------|------|--------|-------|
+| 2026-12-21 | [ASE and ISSTA PC news](plans/2026-12-21-04-ase-issta-pc-news.md) | E0 | done | Invitation wording and submission prompts. |
+| 2026-12-21 | [Unpin FSE 2027](plans/2026-12-21-03-unpin-fse-2027.md) | E0 | done | Restore May news order. |
+| 2026-12-21 | [ASE 2027 PC](plans/2026-12-21-02-ase-2027-pc.md) | E0 | done | Confirmed membership in biography, News and Services. |
 | 2026-12-21 | [ARC DECRA](plans/2026-12-21-01-arc-decra.md) | E0 | done | Added only the DECRA sentence and News item. |
 | 2026-12-13 | [supervision-groups](plans/2026-12-13-06-supervision-groups.md) | E0 | done | Added three honours students and grouped both lists by degree. |
 | 2026-12-13 | [supervision-update](plans/2026-12-13-05-supervision-update.md) | E0 | done | Added Rui Mu to Current and moved Mingxiu Wang to Alumni. |
@@ -66,6 +69,11 @@
 - The user requested a commit and push of both Supervision updates to `main` for GitHub Pages. Unrelated local changes stay outside the commit.
 - Updated `index.html`, the [supervision groups plan](plans/2026-12-13-06-supervision-groups.md) and this log. Current (16) counts combined MRes + PhD students under PhD and lists summer research separately. Alumni (7) uses the degree supervised. Verified 23 unique names, preserved links, mobile anchor placement and toggles in Chromium at 390 and 1250 px. Diff review and `git diff --check` passed. No remaining tasks or blockers.
 - Updated Supervision in `index.html`, the [plan](plans/2026-12-13-05-supervision-update.md) and this log. Chromium confirmed Rui Mu in Current (13), Mingxiu Wang in Alumni (7), 20 unique names and correct disclosure behavior. Reviewed the HTML diff and passed `git diff --check`. No remaining tasks or blockers.
+- User requested a commit and push of the ASE, ISSTA and FSE changes to `main`. Unrelated local edits remain separate.
+- Updated ASE and ISSTA 2027 News and added ISSTA to both TPC lists in `index.html`. Updated the [plan](plans/2026-12-21-04-ase-issta-pc-news.md) and this log. Verified both links (HTTP 200), December wording, unpinned FSE, Chromium at 390 and 1250 px, preservation of unrelated HTML and `git diff --check`. No pending edits or blockers.
+- Unpinned the May FSE 2027 announcement in `index.html` and updated the [plan](plans/2026-12-21-03-unpin-fse-2027.md) and this log. Verified June–May–April order, unchanged wording, link, GIF, two remaining pins, byte preservation elsewhere and `git diff --check`. No pending edits or blockers.
+- User confirmed acceptance. Updated the December News item and added ASE 2027 to both TPC lists in `index.html`, then updated the ASE plan and this log. Verified all three entries in Chromium at 390 and 1250 px, byte preservation elsewhere and `git diff --check`. No pending edits or blockers.
+- Added the [ASE 2027 PC invitation](plans/2026-12-21-02-ase-2027-pc.md) to News in `index.html` and updated the plan and this log. Verified the official link (HTTP 200), news order, GIF, Chromium at 390 and 1250 px, exact preservation of existing HTML and `git diff --check`. No blockers.
 - Added the Applied AI Research Centre Pilot Grant in `index.html` with Xiao Cheng as Lead CI, AUD $3,500 awarded and the 31 December spending deadline. Corrected Jumpstart to Sole CI in the entry and its plan. Updated the [pilot grant plan](plans/2026-12-13-04-applied-ai-pilot-grant.md) and this log.
 - Verified title, amount and date against the offer, only one investigator named, no document links, unchanged surrounding content, Chromium at 390 and 1250 px and `git diff --check`. No blockers.
 - Added the Jumpstart Scheme to Grants & Awards in `index.html`. The [plan](plans/2026-12-13-03-jumpstart-grant.md) and this log track the change. Used the application total as the project budget. The application remains private.
